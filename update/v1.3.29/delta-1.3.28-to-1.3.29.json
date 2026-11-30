@@ -1,0 +1,45 @@
+{
+    "schema": 1,
+    "from": "1.3.28",
+    "to": "1.3.29",
+    "php_min": "8.0.0",
+    "db_version": "20261130233950",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/common/service/TranslationService.php",
+            "before": "72fbf507e4acbd43ebe94a04ae7382540e59c42e3ecf5be5133ebae76d0f7380",
+            "after": "cce19310bf813383ee01dd77d404f25fb4c0e7ac5d2898cddb69e06864675630",
+            "size": 31638
+        },
+        {
+            "op": "modify",
+            "path": "docs/admin-api.md",
+            "before": "ef3f4b165eae1a404cd067ecd67b4fd8509bab613dd0eb3ccb9bc32c0af40385",
+            "after": "cb5616a500e48105c33967e9975c0fa2bf47b869bf09279b04d4855861c8bae1",
+            "size": 71677
+        },
+        {
+            "op": "modify",
+            "path": "docs/topics.md",
+            "before": "4a0d80a2a18cb500ddb159c6ed3bff037291c9886b0a286ffd4b0640c9003973",
+            "after": "524926db4bc6dd6ade9b69b533caeb6448cb4da87b6a839680c8fb4ceac1bc30",
+            "size": 9262
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/admin-api.md",
+            "before": "ef3f4b165eae1a404cd067ecd67b4fd8509bab613dd0eb3ccb9bc32c0af40385",
+            "after": "cb5616a500e48105c33967e9975c0fa2bf47b869bf09279b04d4855861c8bae1",
+            "size": 71677
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/openapi.yaml",
+            "before": "02db5711f386c63c4ee04ef1a6439139314e9fe822dc6b5843481d0ec07caf1c",
+            "after": "de730300f4b301d6831e829b9c9090125141d02486900905b58eb0c7ce2625bc",
+            "size": 116983
+        }
+    ]
+}
