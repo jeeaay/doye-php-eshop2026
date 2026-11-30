@@ -1,0 +1,80 @@
+{
+    "schema": 1,
+    "from": "1.3.29",
+    "to": "1.3.30",
+    "php_min": "8.0.0",
+    "db_version": "20261201051919",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/adminapi/controller/Currency.php",
+            "before": "31ee7d467f49215279608613d6fe1ab3d48e46727b6cffaf81331ea879eab1e0",
+            "after": "9fd67f75f853ee5c3d9af6c1d82e607616cff71a2fcf21a5e3b46893ff411af5",
+            "size": 3903
+        },
+        {
+            "op": "add",
+            "path": "app/common/command/CronRun.php",
+            "before": null,
+            "after": "3398069a2c5ad1d619124cb7a4a6b66549f3e8d2ec063fc820598f5cb62feafb",
+            "size": 7004
+        },
+        {
+            "op": "modify",
+            "path": "app/common/command/CurrencySync.php",
+            "before": "936c46636d01f44c7853e7accc35257e46acf912dfb67be6a8f34b4374d30183",
+            "after": "a104e28ce9737c4afbef4b54e7701db12feac7867d973474545273715dec1069",
+            "size": 2774
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/CurrencyService.php",
+            "before": "8c68c1a10b93ea753895471d3339d2f80dfff11ab531324c0e616c0421709a64",
+            "after": "de2cda0832d5af26412fe11a3240b3fcb43ceb44b4a3a545df83b3f14d86d78a",
+            "size": 23084
+        },
+        {
+            "op": "modify",
+            "path": "config/console.php",
+            "before": "816cf1ae11eae64c819b57975bc3fed46a1a2fc7d4018a3f50bd0033b741bfca",
+            "after": "ebd2992c97bcc914405f5c310a48dee187db34b5be029bfd676dc944169854c2",
+            "size": 2431
+        },
+        {
+            "op": "modify",
+            "path": "docs/admin-api.md",
+            "before": "cb5616a500e48105c33967e9975c0fa2bf47b869bf09279b04d4855861c8bae1",
+            "after": "7ade529eb27f2141df3f75a1faa07e2b01fecad133235553b59b82f58d29d951",
+            "size": 72097
+        },
+        {
+            "op": "modify",
+            "path": "docs/i18n-multicurrency-checklist.md",
+            "before": "6282c12aa53b084438d13f60d825586709635376c6796f743f1a9a0b75febae2",
+            "after": "83349dd6dfbf58329bad3045b24a5d9ebefc9e6f32ff1d26746821a058dd387c",
+            "size": 14764
+        },
+        {
+            "op": "modify",
+            "path": "docs/i18n-multicurrency.md",
+            "before": "47c40d14e566aac26e0e41b4cf4af78da6de89b3abe6179a1d052fe04f6695d1",
+            "after": "88e6c2af6996d3c2ae4a3ebb99fd2ff9ac77ec091c5211fa78cfa128da667cbe",
+            "size": 19806
+        },
+        {
+            "op": "modify",
+            "path": "docs/site-edition-mode.md",
+            "before": "ace144795575669b80feee2dff0d8c28b6a0d329d5e50913342918f5ea036001",
+            "after": "74f7cfc2f58924579913d6a06557a8350ba0261b582ba9c70e154f28f241bcc8",
+            "size": 11526
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/admin-api.md",
+            "before": "cb5616a500e48105c33967e9975c0fa2bf47b869bf09279b04d4855861c8bae1",
+            "after": "7ade529eb27f2141df3f75a1faa07e2b01fecad133235553b59b82f58d29d951",
+            "size": 72097
+        }
+    ]
+}
