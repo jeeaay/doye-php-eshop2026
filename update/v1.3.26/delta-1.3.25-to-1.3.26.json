@@ -1,0 +1,325 @@
+{
+    "schema": 1,
+    "from": "1.3.25",
+    "to": "1.3.26",
+    "php_min": "8.0.0",
+    "db_version": "20261119110202",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "CHANGELOG.md",
+            "before": "b5fb7bc9c005840af63781c6734bd30d643c2976f677d881faf9bf8478fe2548",
+            "after": "e44fbf19e8c0531d4137035e0cc5384c4caf569b5807399bb539b87927ffdda4",
+            "size": 35940
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/controller/Brands.php",
+            "before": "194ad3ef28d67dece7b70d05f328b8ac22fcfcfd8ecf7a8bc9960f79cac4ea27",
+            "after": "48c15b7e27fd0e1168a1659e6be694abc72ffa787a583a171cef7fa6c7deeb97",
+            "size": 8571
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/brands/detail.html",
+            "before": "d4773d5e168d01a864242f79e1d8303e4aebcc6aa345b944159bc085950d6bfe",
+            "after": "5405fbbd3645a8b212b861cd0a8cf1cbe47d907f1512eaecb07990c430ce791b",
+            "size": 5821
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/brands/index.html",
+            "before": "6f641258269531861d52f542c1549576e05b6b9cc062414a307611fcc03e1f3a",
+            "after": "f13fedc925977956cfb6747ac6a8e2e856998689bb53338d332a8b6c63b21a2a",
+            "size": 9985
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/multilang/index.html",
+            "before": "1f0a3879b74ed3b732388edbd90080843b354a535c028bc2efef0c49856e85c6",
+            "after": "754e29a5c275cc75b9383d5754ba12508f4fdd67954678117834600059a79fa0",
+            "size": 14333
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/products/form.html",
+            "before": "c70c04803ddc5a496ff3850a865f3684fa4a23f0bbfb94ee9159e53c434be724",
+            "after": "01bbb86aeb48718cfb8d0a1b7b2d478bb7b30e12b77511f2cfb3232097c10fc1",
+            "size": 24870
+        },
+        {
+            "op": "modify",
+            "path": "app/adminapi/controller/Brand.php",
+            "before": "a90c1113ded62829f6be5ffbc9bbb1dfd25ab6bdf8f1525fa0c7d8d8d1c5978d",
+            "after": "c0c2142873794e313a3fc360a74c595b3dc0818578f95ef2bf8a24cb548e0fc9",
+            "size": 4251
+        },
+        {
+            "op": "modify",
+            "path": "app/adminapi/controller/Product.php",
+            "before": "b7ad217fc0e213f8f20f40245a972b85ed3be6b3c626a24477f99a9213d5d987",
+            "after": "c04f1c92b3bdb5983d803dccfd0d5e360f248e47abc70226faf27034bb7eaf5a",
+            "size": 13075
+        },
+        {
+            "op": "add",
+            "path": "app/common/command/MediaCleanup.php",
+            "before": null,
+            "after": "bcc15348d759c0c0c53c83d3ce495324498e77e57749b4d50b48ee94cb00b666",
+            "size": 5364
+        },
+        {
+            "op": "delete",
+            "path": "app/common/command/ProductMediaCleanup.php",
+            "before": "4d3d4f4f0e1ec1bbb3702514ffa1cda3788562cd9883d64d5b97bd819ce0544d",
+            "after": null,
+            "size": 0
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/AdminCrudService.php",
+            "before": "175f33404a0d68220dddaeefcbb40365bc6e97153c284f076ac2c6452dca8a9b",
+            "after": "b5f01c365e1701aed65d0066ffc7867f34ae12d4abcfe332846b59fd294d3a7c",
+            "size": 68476
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/LanguageService.php",
+            "before": "8a3e188026d61dc65c75a33c9fbf25660a011e56ba7ee88a7c112b2ac6400d6a",
+            "after": "133464d8c05266aa33ec1a7e241c4bb09668517225db93dbed2fcba83bb9d8a3",
+            "size": 7410
+        },
+        {
+            "op": "add",
+            "path": "app/common/service/MediaReferenceIndex.php",
+            "before": null,
+            "after": "7e3253ebe3391eb45c05b43431f5eb363ef00a786857fa848642bcac097fbef5",
+            "size": 9432
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/MediaUploadService.php",
+            "before": "0392eba8fbabe00f05da4dd2fc4e699ab4a6c548c4621c40b515a766a1d50d8d",
+            "after": "596aec634a086a1b258732ac972e96201f133b7ec03e01b5b52ea68d82805010",
+            "size": 44398
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/StorefrontService.php",
+            "before": "c7192983c023681de593d06110201f6b7caddd17fe482c713d0e7a071451275a",
+            "after": "e543a4b56970190bf374b037965b8b5b9d0ab1013958ea7b980516d81401dfff",
+            "size": 29912
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/ar/site.php",
+            "before": "c0ea276edcc91a70173069c0d91d35912470f95f1a8beb18ae5940f24f7e2ad9",
+            "after": "37123f63f31a28bb86aa54e08827e952fe0dc5692b15e2e7fb825b20e79b8ab9",
+            "size": 10252
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/de/site.php",
+            "before": "b8ca5414154752dbb83642fb96dbef24f48b744139dc8291a2f4241e684cd5b7",
+            "after": "df33a02d26cea5fae469e0004ce92effee20aaacb214daa27a85038b14168ea5",
+            "size": 8958
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/en/site.php",
+            "before": "0637d29f86c8916ea066af08cf67f8541cd87cb8f1684536c5816bde72a63353",
+            "after": "c0f806b39f2b8e60459dbda22e00f9a60e4cd951335791bc57f2e8b390503387",
+            "size": 11717
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/es/site.php",
+            "before": "0f2eda175380675baebd88fd3a13e8384f761e5072c5d1c4a7a7b1b34b25329e",
+            "after": "ccbbcdb29b426074404ef023240764da26d0123f74d40a8f2e7e2a9288471a9d",
+            "size": 8876
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/fr/site.php",
+            "before": "8f8b1b729465138eb5471aeb2b0a12ae3ca70b6f36eef9ae7607863119a48355",
+            "after": "3e62e1bca4fffd4c4427c4d3cb08746e50fb1af01deab25c1d020fa1f0bc2d00",
+            "size": 8987
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/it/site.php",
+            "before": "54ca552d3a12b3cffe0cda17c593229910d0c5966abcb5f2ab9a5a0f523a362a",
+            "after": "db170861c9333ab2052032eb523dfb0547fa7cee44a932caf15aaad2742ae470",
+            "size": 8939
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/ja/site.php",
+            "before": "7a4d2dad2b1f77ee266a3505ffc48c5994db13c10f653b31123b03274da33c2c",
+            "after": "e5ff5ebd3bfaedb1d6248661712e9e54516e175aca38bc0313cd40ab6bd064a8",
+            "size": 9307
+        },
+        {
+            "op": "add",
+            "path": "app/lang/ko/site.php",
+            "before": null,
+            "after": "47437216375aeeeff628c3fd1e4c3d14ac0f16ea0ad56465a352edb8dcf272ce",
+            "size": 12403
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/pt/site.php",
+            "before": "280b31d35c1ded36907acef839e2074c02ba7925ee7c57f62364372dc53eadbd",
+            "after": "5ab3f4f2096dc603b6ab705baeda3d0aef11b129af706be3d13082f8b50c8104",
+            "size": 8898
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/ru/site.php",
+            "before": "a820b4996428b8420ad003e3047f134c66c3a7487bab98230e3f5c8bf0bcc665",
+            "after": "dfdc876ecefa67cee80a65a53e8864922af94afe32fba900981855bb999119c2",
+            "size": 10887
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/zh/site.php",
+            "before": "6c6b47c4394cc47232208ba893a4210f94162aa557c3edff6b104b38a86f33be",
+            "after": "9fd7840e200a8eb13a9299fadd7e4805fd17b8850b9d1f23682312c49eea0fb6",
+            "size": 10314
+        },
+        {
+            "op": "modify",
+            "path": "config/console.php",
+            "before": "cc3d19f822cd0bed83f1ced8f39604bee34c1fbcf753e888a55f7abc018c7f62",
+            "after": "816cf1ae11eae64c819b57975bc3fed46a1a2fc7d4018a3f50bd0033b741bfca",
+            "size": 2373
+        },
+        {
+            "op": "add",
+            "path": "database/migrations/000065_add_brand_registered.php",
+            "before": null,
+            "after": "8f90fb0c2b525cfc5d6d83036cc1d21143b594cdb4f450582afdd707877acc78",
+            "size": 774
+        },
+        {
+            "op": "add",
+            "path": "database/migrations/000066_add_product_detail_css_js.php",
+            "before": null,
+            "after": "6f5ae5c40b3ea3c71e725dad54412bc51e1722d868e26e1493a9f70509df0f6a",
+            "size": 1168
+        },
+        {
+            "op": "modify",
+            "path": "docs/admin-api.md",
+            "before": "e3858164bb72842c3ddd65f0368f6f84e03f681cb2ea4020042af38ae9b09fec",
+            "after": "d28ac3f031779b79e61bb95e707253659097cdfa99a5c9c1e4e6d3bfde8909cf",
+            "size": 64767
+        },
+        {
+            "op": "modify",
+            "path": "docs/agent-guide.md",
+            "before": "899aaf2fcf8904f8913b9ba4a2a3bffeb7d5d7551e5a51b6b872514f3f780560",
+            "after": "5e698c999816070f81865525d53e402d2dad1b9970331e4f848dcaf1342e6ac1",
+            "size": 11469
+        },
+        {
+            "op": "modify",
+            "path": "docs/i18n-multicurrency.md",
+            "before": "e7bd578147f5b7f57d5922650d7f847c39c6e735e3c12cfe858ede837c5794e4",
+            "after": "47c40d14e566aac26e0e41b4cf4af78da6de89b3abe6179a1d052fe04f6695d1",
+            "size": 18516
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/admin-api.md",
+            "before": "d06809f6d1c9ccf7acf01cfd591fa1531737ac865b4ca6b99db021fb4767ddcb",
+            "after": "6ad637c060a3200f21b12e5f2eb3b28033a553261da3b08a47ee726a3261ec0d",
+            "size": 60640
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/agent-guide.md",
+            "before": "899aaf2fcf8904f8913b9ba4a2a3bffeb7d5d7551e5a51b6b872514f3f780560",
+            "after": "5e698c999816070f81865525d53e402d2dad1b9970331e4f848dcaf1342e6ac1",
+            "size": 11469
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/openapi.yaml",
+            "before": "065752cd918d650564e42906755163b37e11bfda47e7149e9ca6a231e4d03997",
+            "after": "8bc7d06782862e3d956aa6008b2a081a6fc8266f1e48b44fe7a87c999a04dade",
+            "size": 106742
+        },
+        {
+            "op": "modify",
+            "path": "public/almi2026/css/mobile.css",
+            "before": "eb035b5c945cde16449d136a15c765a5af21a74024b8c3694b463fd42fe680ab",
+            "after": "790bb02020b819a37456dd86f84cb4748158edb7944c3f8ceb0350d5c6ff3fd0",
+            "size": 15179
+        },
+        {
+            "op": "modify",
+            "path": "public/almi2026/css/pages/product-detail.css",
+            "before": "77996efc556f78e332a87ae2ff7fdac8fcae2c2f101e25337562b327cc1e0fef",
+            "after": "358b8afadff7faaf86d68df072b0fbfa16adf0655fa58214e1d8212c49671756",
+            "size": 19693
+        },
+        {
+            "op": "modify",
+            "path": "public/static/css/pages/brands-detail.css",
+            "before": "d2d2c779347654d608b1264f0537a4ccb61056c656bf85c8341ae043c22bca50",
+            "after": "dde28da459930f4d53f2f8b7a2f79c9e985eb9da28bae8ea1c3428369cc21078",
+            "size": 3616
+        },
+        {
+            "op": "modify",
+            "path": "public/static/css/pages/brands-index.css",
+            "before": "a51eb39fdf9abc1c5c0eab1601ec733977dbc4537e26d6b753f5b8b4c40c230d",
+            "after": "addd9f347aabad87df1c72239db722b834187470e4139e5a68014cc27345d87e",
+            "size": 1696
+        },
+        {
+            "op": "modify",
+            "path": "public/static/css/pages/products-form.css",
+            "before": "912c484d5ea1cfa9b57e1695ccc30c112be211d9a580f5862a66155d85a345bb",
+            "after": "f99a76c3002ce1e974440e694d1b63cfadc56ebd73b270d57a8a9bdc44da5ea5",
+            "size": 4169
+        },
+        {
+            "op": "modify",
+            "path": "public/static/css/style.css",
+            "before": "67250a5d26a2bbf9d12f6ed5bc9095b6491764f98a51a86294e5db09063d8775",
+            "after": "c0a1d1bf06c4a351dfa50cf1ae705f1c1386edeb22ca1531c2f9e1a53e735faf",
+            "size": 17927
+        },
+        {
+            "op": "modify",
+            "path": "public/static/js/merchant-profile.js",
+            "before": "b9b46300d58b3404f9edc68cb3478a69266511c7a2ad09a8a6ab8cdf7990c70c",
+            "after": "f6702db82dfd4fad854ad261a3a3fddc217d59abd404ac00c01bc8fdc433c42d",
+            "size": 7426
+        },
+        {
+            "op": "modify",
+            "path": "public/static/js/product-editor.js",
+            "before": "19955f272aef110ccb21a46bc3a9f071fcc2bb57371b6aa23474804104537046",
+            "after": "ef6d4ae991ef0823c1ad8eba7bd033984903e2865aa7724a8f9413734363455a",
+            "size": 31948
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/layout/base.html",
+            "before": "f2fbb1504bf0fc6b0080c95fc8b7b1a2683c110dc45db72a557eb27600137fa7",
+            "after": "4154e33082331566b1fe16d4a51cc958ca0adb366cd416cb4923e10f1dbf36d4",
+            "size": 20377
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/product.html",
+            "before": "c11361f20552e3aaac5abb2c7f58fc42844e75d4ea55ea266053a75363c721c0",
+            "after": "c556bf2cc91af715de0924018a2836568d982dc0c19e0e341e71ddad3eabe304",
+            "size": 32135
+        }
+    ]
+}
