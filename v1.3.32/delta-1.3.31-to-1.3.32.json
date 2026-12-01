@@ -1,0 +1,17 @@
+{
+    "schema": 1,
+    "from": "1.3.31",
+    "to": "1.3.32",
+    "php_min": "8.0.0",
+    "db_version": "20261201084628",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/common/service/CurrencyService.php",
+            "before": "de2cda0832d5af26412fe11a3240b3fcb43ceb44b4a3a545df83b3f14d86d78a",
+            "after": "16fb4abea295e0a2478a99ee2bc61df9e391478383e26d5682ebc7db41806994",
+            "size": 23434
+        }
+    ]
+}
