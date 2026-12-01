@@ -1,0 +1,52 @@
+{
+    "schema": 1,
+    "from": "1.3.33",
+    "to": "1.3.34",
+    "php_min": "8.0.0",
+    "db_version": "20261201084821",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/controller/Index.php",
+            "before": "69480389ff33607deb07023cdf541553c1bf07fa72ff2617be4662dfec8042b0",
+            "after": "8baec8ccef65a7b87a2c01a900164aae021ec35abd9e8687d2f5b72ac56d234e",
+            "size": 4633
+        },
+        {
+            "op": "modify",
+            "path": "app/controller/SiteBase.php",
+            "before": "b6bd624ddf655007f6e5cc17127d0ecb9236a1f608888bb549d97b0d2f2ebee4",
+            "after": "744cbf17ab285e249032a488d83b2be1876efdce40c7d859534ba28f25b2b7f6",
+            "size": 10205
+        },
+        {
+            "op": "modify",
+            "path": "config/setting.php",
+            "before": "cb5386411eeb12551e08c57f2fcef4c770f101ddb12bd1611b27586b5439252a",
+            "after": "120afaddb07b54a453739939519b1d6490da6525c51a4a83bafe3591451164e7",
+            "size": 23942
+        },
+        {
+            "op": "modify",
+            "path": "public/almi2026/css/mobile.css",
+            "before": "790bb02020b819a37456dd86f84cb4748158edb7944c3f8ceb0350d5c6ff3fd0",
+            "after": "e0877d502b9619689f8910d3ef988a30c81c1d0f86116297f6e01b55e6b1e61e",
+            "size": 15354
+        },
+        {
+            "op": "modify",
+            "path": "public/almi2026/css/site-addons.css",
+            "before": "463c0183a814b1686100defbcc6a2f3d4a3972d18d31690a6db2603c0203d4db",
+            "after": "2940036f04074ebb740c4664fca326ea19ceab7956fdf88e6c2ba27b0ee58701",
+            "size": 12413
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/layout/base.html",
+            "before": "4154e33082331566b1fe16d4a51cc958ca0adb366cd416cb4923e10f1dbf36d4",
+            "after": "8df2f41f7821ca21303cda4c215f06ca8a01275eb47c9138d2be21068cee648d",
+            "size": 20387
+        }
+    ]
+}
