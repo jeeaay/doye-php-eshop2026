@@ -1,0 +1,17 @@
+{
+    "schema": 1,
+    "from": "1.3.32",
+    "to": "1.3.33",
+    "php_min": "8.0.0",
+    "db_version": "20261201084821",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/adminapi/controller/Template.php",
+            "before": "3f56da6bf302ffc377792fae35d919ba802bfa6d5474031484e38305c198de57",
+            "after": "af146638f365216f5efb94aab0ee94e8086f25aee17bfdad2a576efdcb86e99c",
+            "size": 4344
+        }
+    ]
+}
