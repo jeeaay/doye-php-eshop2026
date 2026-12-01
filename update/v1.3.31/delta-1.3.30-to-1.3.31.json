@@ -1,0 +1,17 @@
+{
+    "schema": 1,
+    "from": "1.3.30",
+    "to": "1.3.31",
+    "php_min": "8.0.0",
+    "db_version": "20261201084423",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/adminapi/route/adminapi.php",
+            "before": "53dc9ed52020096ad16dcc6dd4994f31e601e277a8d851a52069c25613d8e33a",
+            "after": "a12e11df137477f4327693fc8c9380e44e05b5ae3e9680c9d4f0223943eb292b",
+            "size": 13307
+        }
+    ]
+}
