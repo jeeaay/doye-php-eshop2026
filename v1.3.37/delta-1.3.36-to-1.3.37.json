@@ -1,0 +1,17 @@
+{
+    "schema": 1,
+    "from": "1.3.36",
+    "to": "1.3.37",
+    "php_min": "8.0.0",
+    "db_version": "20261202180636",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "config/update.php",
+            "before": "cbfc744067f9a87cd8322eb1be734dd5aca3b9c30f5545ca20278a880871824a",
+            "after": "088357efe07f2511140cae4dc255043e63d2a2aa34ec4e7a2977e1d09df874cc",
+            "size": 5511
+        }
+    ]
+}
