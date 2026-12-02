@@ -1,0 +1,24 @@
+{
+    "schema": 1,
+    "from": "1.3.37",
+    "to": "1.3.38",
+    "php_min": "8.0.0",
+    "db_version": "20261202180636",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "add",
+            "path": "public/almi2026/img/favicon.ico",
+            "before": null,
+            "after": "a7256c56ff33c0b823678a5067f9071dfae9cfad2b28e010c04796746e7de05f",
+            "size": 44268
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/layout/base.html",
+            "before": "00a298999671cf915ff4810308ca8d4bef6c75d3dd5f4357f1f80efa8d6da7ab",
+            "after": "e8ef4fa4e3d9ae1c38bffd1733bffd3db769b192885d3eff2ed714d83a39ff9b",
+            "size": 22105
+        }
+    ]
+}
