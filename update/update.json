@@ -1,8 +1,8 @@
 {
     "schema": 1,
-    "latest": "1.3.38",
+    "latest": "1.3.39",
     "php_min": "8.0.0",
-    "signed_at": "2026-12-02T18:16:21+08:00",
+    "signed_at": "2026-12-02T18:57:54+08:00",
     "steps": [
         {
             "from": "1.0.0",
@@ -1137,6 +1137,24 @@
             "db_version": "20261202180636",
             "db_breaking": false,
             "notes_url": "https://gitee.com/jeay/doye-php-eshop2026/blob/main/CHANGELOG.md#1338"
+        },
+        {
+            "from": "1.3.38",
+            "to": "1.3.39",
+            "asset": "delta-1.3.38-to-1.3.39.zip",
+            "asset_size": 23820,
+            "asset_sha256": "64d277925e57f7294fec19a09925ab69be1669ead65e326856d998f85ab9d38a",
+            "ops_asset": "delta-1.3.38-to-1.3.39.json",
+            "ops_sha256": "be2e85fcad43593f5468f1bed38ed9392eb31d7a8b3c86e4e9ff1b73149934ad",
+            "ops_count": 6,
+            "delta_bytes": 2029,
+            "need_vendor": false,
+            "vendor_asset": null,
+            "vendor_sha256": null,
+            "vendor_size": 0,
+            "db_version": "20261202180636",
+            "db_breaking": false,
+            "notes_url": "https://gitee.com/jeay/doye-php-eshop2026/blob/main/CHANGELOG.md#1339"
         }
     ]
 }

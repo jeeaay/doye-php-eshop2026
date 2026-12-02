@@ -1,0 +1,52 @@
+{
+    "schema": 1,
+    "from": "1.3.38",
+    "to": "1.3.39",
+    "php_min": "8.0.0",
+    "db_version": "20261202180636",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/common/service/StorefrontService.php",
+            "before": "436269067803108d25bd78f645655a1ea31acb156a30640f07c3a551f1af18f7",
+            "after": "a7253b9e17e510146904894b4c653997016182ca1309cbc843dc292898c3738e",
+            "size": 37073
+        },
+        {
+            "op": "modify",
+            "path": "app/controller/Category.php",
+            "before": "78361d72aec28d4d53c0619eda2fe67fced8ceec53d0fd5dbc878e6f63350269",
+            "after": "77fcfcbcc4b1c76f608eedb9a02a9cd0cdd7ca97f6a35f01f692530d327671d0",
+            "size": 3548
+        },
+        {
+            "op": "modify",
+            "path": "app/controller/Product.php",
+            "before": "f276a14942ca13b9d21a1480241b4c79dfe2e6f8608861425b5f590cf38470f5",
+            "after": "773da38863137d0f302a2a2d44866b41b1f759a6221e0f196bdd0821822b5fcd",
+            "size": 12517
+        },
+        {
+            "op": "modify",
+            "path": "public/almi2026/css/mobile.css",
+            "before": "f098ab9dfc222efc383914db0eeb8384de10b37dc366c78c4921d3ec871776b7",
+            "after": "d1dfdd3e8fa9c07ac35a744366520c0babb0a2eeb7e15d291f163ca19f8d77d9",
+            "size": 16582
+        },
+        {
+            "op": "modify",
+            "path": "public/almi2026/css/pages/product-list.css",
+            "before": "ccdae63088cb21dd14a43588a2fe380ced98ad2f1014aadeb92f10c7f9d1f96c",
+            "after": "700e77895f7c3aad064b7e564c60a5f4b920a673b9de7ca9f7839e67bd775112",
+            "size": 4353
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/products.html",
+            "before": "a0f03203ac315586d02972ec297c779f2e5f503ee06a90d59a181aafacf8871d",
+            "after": "a10b7ec946161f3d591cde9274b37a1f0c7e797baac62e8a80500ac79d3d2473",
+            "size": 4880
+        }
+    ]
+}
