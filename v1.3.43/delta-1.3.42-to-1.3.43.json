@@ -1,0 +1,59 @@
+{
+    "schema": 1,
+    "from": "1.3.42",
+    "to": "1.3.43",
+    "php_min": "8.0.0",
+    "db_version": "20261203154345",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/adminapi/controller/TemplateTranslation.php",
+            "before": "52ea8f5d788d5061fe95ed51ba0ecb58bee754deaa7f830d3dfb8e9d49582ca8",
+            "after": "dc99403a4e9f0627a703482a5c7bfab8945fb43ed3392d18200367cddc30f983",
+            "size": 6722
+        },
+        {
+            "op": "modify",
+            "path": "app/adminapi/route/adminapi.php",
+            "before": "3e1ab6990f213bedb092c5ae549db9190c8cb96efbed02920b183771c6fc8f92",
+            "after": "daec4128ec66e54f020812685e99eecbcfeb132955aca6fa116a42229eb78836",
+            "size": 14930
+        },
+        {
+            "op": "modify",
+            "path": "app/common/lib/translation/HtmlTextExtractor.php",
+            "before": "bd5b28383acb38e78b632b1a822e55cf37423c67a8c0b5c1e456a0341749a152",
+            "after": "93850f047b3ee3bb5fa6964590f49404d0c3593247f3bdb23b4eb6a16d7ccf14",
+            "size": 8429
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/TemplateTranslationService.php",
+            "before": "4e16ee8dd7bd85b46e9a61fb65eb5361d2914bde7b9fc0e24ba8ff3acfe20e8f",
+            "after": "d6d9b0607144d442e52d41a6abd18a6a6d26ec617ca8e578f580bce1e8b27c40",
+            "size": 30298
+        },
+        {
+            "op": "modify",
+            "path": "docs/admin-api.md",
+            "before": "cec3bde1b69b4b5fdac917f73469256130cfeb46c4c480a03c32324c0fe5586d",
+            "after": "7dc278539c659fa0a1cfe2c60a8d75b5c1e780ff64bb7ac4a4eb60e2eaab4fa0",
+            "size": 79180
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/admin-api.md",
+            "before": "0d5e3b9420bbf05e48ecdc60308fd867a35fab46d905cfaf55e4d7af0d37b8f9",
+            "after": "f9783c304bea777a210b44b6d5073677ba1881f2cc60d09ae1f231b7d213ed54",
+            "size": 76675
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/openapi.yaml",
+            "before": "51706b7d01b1840538cc341ab50512a2100e74df373095e798cc0ab6880f62f7",
+            "after": "2d5bb62f67c26c14a2ef598220d4c9e7c866e4336b0ac7e677db403b70e650e1",
+            "size": 126319
+        }
+    ]
+}
