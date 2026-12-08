@@ -1,0 +1,45 @@
+{
+    "schema": 1,
+    "from": "1.3.49",
+    "to": "1.3.50",
+    "php_min": "8.0.0",
+    "db_version": "20261208121003",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/admin/view/media_storage/index.html",
+            "before": "6d3cf7e1111940f1e4a48363bae6e92d5c9dd642767bfc43a13e489ff4f8ec81",
+            "after": "33c8386b4815705ebc869527d31a4a2a346d9ceabca49c0906be0d0764b9223b",
+            "size": 16359
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/CloudflareApiService.php",
+            "before": "2f0290faeed28352aa59edc2c30e431780645bebc1ed301bb5ea26298d2ebf52",
+            "after": "fc6d5aac7dbe26b3abcd396f6c0f5e1b80177c76f2aa13ea0d4b7c8990a39187",
+            "size": 76561
+        },
+        {
+            "op": "modify",
+            "path": "config/setting.php",
+            "before": "043c08f471b8ee9c467b225473058c80db5f5341ec6101ad41ef40e87458b262",
+            "after": "538f9a6025eda113f48f9ffb5aad00c399357f18baacd48c756599b739fa4819",
+            "size": 32927
+        },
+        {
+            "op": "modify",
+            "path": "docs/r2-media-storage.md",
+            "before": "083c309425660f607466a68ed30ca87c50320ef0087d8c6223101bb564e51366",
+            "after": "5d42b40fe36949d2a830f2bb36b09944a92b2723a83e858c42e60e66aa283340",
+            "size": 31999
+        },
+        {
+            "op": "modify",
+            "path": "public/static/js/media-storage.js",
+            "before": "103557b282553ddd436fe73883d251655d54485017f96f8fc371e7d18251ccbd",
+            "after": "d6c360d228f7742785fe3cd5ade5179499ba8adc15dbb9599e2f87a73dff6731",
+            "size": 28710
+        }
+    ]
+}
