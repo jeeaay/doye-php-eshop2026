@@ -1,0 +1,52 @@
+{
+    "schema": 1,
+    "from": "1.3.50",
+    "to": "1.3.51",
+    "php_min": "8.0.0",
+    "db_version": "20261208121003",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/admin/view/media_storage/index.html",
+            "before": "33c8386b4815705ebc869527d31a4a2a346d9ceabca49c0906be0d0764b9223b",
+            "after": "0421d50fc9df71fed92bb054f91ca03fa49076ebd62d190dd33e5e804d956fdc",
+            "size": 15544
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/CloudflareApiService.php",
+            "before": "fc6d5aac7dbe26b3abcd396f6c0f5e1b80177c76f2aa13ea0d4b7c8990a39187",
+            "after": "81a54aec090fd869e4dad2774cdfab6c24d990cf813073eb9fbba668647b969a",
+            "size": 77484
+        },
+        {
+            "op": "modify",
+            "path": "config/setting.php",
+            "before": "538f9a6025eda113f48f9ffb5aad00c399357f18baacd48c756599b739fa4819",
+            "after": "73d7ab3a3c346e43ef6e14302756f422de2ab274ea4810ef139b414a03af5b38",
+            "size": 33136
+        },
+        {
+            "op": "modify",
+            "path": "docs/r2-media-storage.md",
+            "before": "5d42b40fe36949d2a830f2bb36b09944a92b2723a83e858c42e60e66aa283340",
+            "after": "f2602ec0104c9e2dfdf441770eed6a180ac16c6436b36a15d7e6a21ab9155aa3",
+            "size": 32540
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/cloudflare-token-agent-guide.md",
+            "before": "629a7b5611eb1e1afe9fb2ac110eb4f7af746bde74aa4adcb32c938d6a7f975e",
+            "after": "786d55caf30654e04e89437729898de7440c720450c51c22296d558dae2cbd17",
+            "size": 8151
+        },
+        {
+            "op": "modify",
+            "path": "public/static/js/media-storage.js",
+            "before": "d6c360d228f7742785fe3cd5ade5179499ba8adc15dbb9599e2f87a73dff6731",
+            "after": "fa7972231eedff587c20d1cfe9eda45e8bf3efe5a88f276c415c89dd1a1a0615",
+            "size": 28356
+        }
+    ]
+}
