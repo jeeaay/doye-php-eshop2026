@@ -1,0 +1,87 @@
+{
+    "schema": 1,
+    "from": "1.3.52",
+    "to": "1.3.53",
+    "php_min": "8.0.0",
+    "db_version": "20261208121003",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/common/service/AdminCrudService.php",
+            "before": "f1a42e6ad4b82fd7a9c0f6ccec3e868e9fcdd235eabacac6ab27ec593be18729",
+            "after": "f302b234b6bbfa078cb06a72d145d335ce09824db45cdd0e943ec60c94009275",
+            "size": 83636
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/MediaUrlService.php",
+            "before": "edabdc86b8246bd6b46abe82e84b011f483d916719e45980e5361bb098650184",
+            "after": "d9f0ad98229dff1b6b0351743271b0f8c721f5ff1b2b496477a117ede4cb7062",
+            "size": 9603
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/StorefrontService.php",
+            "before": "f23b0c8ad60f5e1020fcc44c132c8b61b6af0337542dfb64bc6f3b0abb13cd55",
+            "after": "a6db335528ffe8986078e1f8e1978c2972ce73f7f7e949064ff16a0e6965f174",
+            "size": 44383
+        },
+        {
+            "op": "modify",
+            "path": "docs/admin-api.md",
+            "before": "69aaa89a254faf603de2cc1c6d6ca23198d6eea690abb99ef684485f13c06a8b",
+            "after": "b46d1bdbe266ec41cf40b815348bd657f5b9380d882d66968c890eb794e0a86a",
+            "size": 90590
+        },
+        {
+            "op": "add",
+            "path": "docs/issues/2026-12-08-media-cdn-naming-backend-issues.md",
+            "before": null,
+            "after": "be4e346a825fd384ad31b4a7e0d0f3302c123b0dd2dfa79e867da090a3c8859c",
+            "size": 5973
+        },
+        {
+            "op": "modify",
+            "path": "docs/r2-media-storage.md",
+            "before": "dda169aa200c3662ca176860965cc8b016b79707ea1fd95dbdb9e2a4b2adf389",
+            "after": "85ac5b9b268c45b768511bb3c29e9206b86b3b1ab40eb1b3b944e8f1c636d087",
+            "size": 33439
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/admin-api.md",
+            "before": "69aaa89a254faf603de2cc1c6d6ca23198d6eea690abb99ef684485f13c06a8b",
+            "after": "b46d1bdbe266ec41cf40b815348bd657f5b9380d882d66968c890eb794e0a86a",
+            "size": 90590
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/openapi.yaml",
+            "before": "d702e4e34bf85cdddc1e9d0f05de729dab2c0eec8d8ead8ede09e0878f6a3981",
+            "after": "ef72e01736ec7773dcfe70bedde3e7b85814b466cde6620ff1942c6cfd3b78c8",
+            "size": 146526
+        },
+        {
+            "op": "modify",
+            "path": "public/almi2026/js/product-videos.js",
+            "before": "795895cc56b98ab8a8ea07e5d090ad9732cc0e888d3288922c280097a89423c7",
+            "after": "96b2defdf00de45ef329aca6c82af8bd3a37c5a950667bf38cfb8245c89d55c2",
+            "size": 6525
+        },
+        {
+            "op": "modify",
+            "path": "public/static/js/product-editor.js",
+            "before": "648846d1f9f2a39f6b72a79f68c725d79ce4589de9766b140c5bb0fdd35b6d4f",
+            "after": "94c6af5b1ac0726d996e5037084072dee7d95eec880ac1e368afa0f297015a65",
+            "size": 49873
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/product.html",
+            "before": "3b5ddde23c4ff1125177730d477e5e81dac633d7a19a2d285a546fc6b20c0ab9",
+            "after": "2e90409974971a469824d555327299191267ab651f9eaa847d15c097a98a9c06",
+            "size": 37479
+        }
+    ]
+}
