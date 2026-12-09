@@ -1,0 +1,136 @@
+{
+    "schema": 1,
+    "from": "1.3.58",
+    "to": "1.3.59",
+    "php_min": "8.0.0",
+    "db_version": "20261209152714",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/admin/view/products/form.html",
+            "before": "98aea07f93ad920d28bbbd8b8dabf102512728591ec8e53c79436fe62cf85993",
+            "after": "1a13f96b6a4dd7e9d2c0fca4190bd35df6014a5992843fe3182b29711d7ae9f3",
+            "size": 29830
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/AdminCrudService.php",
+            "before": "f302b234b6bbfa078cb06a72d145d335ce09824db45cdd0e943ec60c94009275",
+            "after": "7c8be98a32c171ed5f16f5cb27c31155fc0c185bca234f73152c84a2be5b456d",
+            "size": 83929
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/TranslationService.php",
+            "before": "25ac34f7c9cb1a643c6de64aaaa1d90c5bc31c3329e9a2cb4ad1c8441d9af967",
+            "after": "8f4b3b8f16626449c49c72e856a7d65b648d3869d4cd1c1bf7af17f8ca879e9e",
+            "size": 39028
+        },
+        {
+            "op": "modify",
+            "path": "app/controller/Product.php",
+            "before": "10a7870fede89da0f86004358a8f805c230e9f2b2e7627fa93ab8dbc0e0880f8",
+            "after": "784509ac3f880f79374b7f6b0b712b0bb95a5cefd15845d6a607d1eff609b230",
+            "size": 18358
+        },
+        {
+            "op": "add",
+            "path": "database/migrations/000083_widen_product_subtitle.php",
+            "before": null,
+            "after": "65aa6a70f4a1956cf6d0d0df6abe2b9e0faa262cdfd677fb6e1568b671b77a46",
+            "size": 1052
+        },
+        {
+            "op": "modify",
+            "path": "docs/admin-api.md",
+            "before": "24925e9efc969ad2b277fd202d9af336fc9e45506398d1121f7e37b62ffea298",
+            "after": "b964d9bd1f11f3525de0d8d1fc2f0f6c8e291370be605044157249e8f965156c",
+            "size": 94928
+        },
+        {
+            "op": "modify",
+            "path": "docs/agent-guide.md",
+            "before": "4453af2c8f55382bbb9edb09ff7516a65e8f72027086ba8c248147e900d6441f",
+            "after": "a1fab515f539c0481469dd18f8961038cab28a4e65cad7bfa9457705675bcf92",
+            "size": 14766
+        },
+        {
+            "op": "add",
+            "path": "docs/issues/2026-12-09-product-title-fields-backend-issues.md",
+            "before": null,
+            "after": "32e9b004fdf28b884f7a5740908cae2958dd8acc2061c51d25bfe2b8a8d2199a",
+            "size": 14381
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/admin-api.md",
+            "before": "24925e9efc969ad2b277fd202d9af336fc9e45506398d1121f7e37b62ffea298",
+            "after": "b964d9bd1f11f3525de0d8d1fc2f0f6c8e291370be605044157249e8f965156c",
+            "size": 94928
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/agent-guide.md",
+            "before": "4453af2c8f55382bbb9edb09ff7516a65e8f72027086ba8c248147e900d6441f",
+            "after": "a1fab515f539c0481469dd18f8961038cab28a4e65cad7bfa9457705675bcf92",
+            "size": 14766
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/openapi.yaml",
+            "before": "e603852d70920edc52e284a83ab938e76f3ae9909b876f84121ce80bb53bb707",
+            "after": "1e4aa20b3812721ed89f128d5b30815e9aeec96a00abc68933af8027141cdb0f",
+            "size": 149851
+        },
+        {
+            "op": "modify",
+            "path": "public/almi2026/css/mobile.css",
+            "before": "7dfb2c12fed09dc4205c74ffdddcc6717a929dc1f758b893e59a5e20c99bcb2d",
+            "after": "89f842b2c1b7250c89bd94be88bc18a42a13b103b319f6e995ba505801e48766",
+            "size": 19313
+        },
+        {
+            "op": "modify",
+            "path": "public/almi2026/css/pages/product-detail.css",
+            "before": "147158a9d79f1ccb69f16bfd4357d0c9a74ccc9b48b7285f50baeb86b6f53090",
+            "after": "9e8327531d66daf43f6ecd65bd627ea6923a8d364af6b1f6178217de693d56e8",
+            "size": 21868
+        },
+        {
+            "op": "modify",
+            "path": "public/almi2026/css/pages/product-detail.sass",
+            "before": "6391022e625f830d4fb6864cba5f3816101ab809ab72944d2e5008a56a77c9f9",
+            "after": "face6e2f70ed02a4aa9039787abe55607d569530f5f4eccd9df8cbfc99deecca",
+            "size": 27392
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/index.html",
+            "before": "0c49c724fd851e0ab114ec4b71ba3d08cd61dc2de1210871dc87e71ad9a2d6e2",
+            "after": "a55e0e8e41ea20ad9932219224736a6db5e60dde1b90c14909dce9310d72489b",
+            "size": 13995
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/layout/base.html",
+            "before": "9313834db3474d9bf8fdcb81e5e30febb102ddf56229cd16d881aab8f4bc85b0",
+            "after": "39da191f701f7c8281cf49f3c1647f2630e9d59356fd9b4fa837ae925a479986",
+            "size": 22780
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/product.html",
+            "before": "86297e399941620e7716cdf8e13723890f67afd784a3e09bd60b0dbaa8dfa811",
+            "after": "e8c972a769512ad3425996cc6d81aca18475216364b8ba5bc3bd6aed36f62ed3",
+            "size": 37708
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/products.html",
+            "before": "23c78427ec7c26640d5d16f3817aa5fe5ccf8d3ae4c8fcb799a040fb552e2fd6",
+            "after": "79e8b01b5e218f93cd319ee898cf9c4b5c234fe0846da09c68eeb90f05837cb2",
+            "size": 6139
+        }
+    ]
+}
