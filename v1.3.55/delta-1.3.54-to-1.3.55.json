@@ -1,0 +1,45 @@
+{
+    "schema": 1,
+    "from": "1.3.54",
+    "to": "1.3.55",
+    "php_min": "8.0.0",
+    "db_version": "20261208121003",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/admin/controller/HomeOps.php",
+            "before": "1408db7654225900f7e09ef12f00a0ebbf8919d1e6302613ed43b5864b931736",
+            "after": "dc7cf8917ad61a18dead161245759ed2addbafac95e9301f90d954052120cbcc",
+            "size": 7717
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/home_ops/index.html",
+            "before": "b93ff335ca7745619f34405a9f568828839f382997e9fbba12db101a6facc053",
+            "after": "ae30ad678cdd620995c29b5754f2686fc2fd8684f3f9e2abfd2d6f2b9d005f53",
+            "size": 34027
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/R2UploadService.php",
+            "before": "c2794c604b6e7343716bff84f7ac8116d463a33d0914bbe4437d74b8e6548d3f",
+            "after": "4bcafb7c230756a4856cfe743e0db572061730fa13785316e6b4038498c81aa3",
+            "size": 56148
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/TranslationCoverageService.php",
+            "before": "a1710b18c06c23f7482b6fcf632850a8ffd29a8d2afcab6d5acde01c6fea84a0",
+            "after": "b324176658c4bdcedefb5553c6edf66db0f98ccbc5692e6ca7916c788c475c23",
+            "size": 6724
+        },
+        {
+            "op": "modify",
+            "path": "public/almi2026/js/site-pages.js",
+            "before": "c0cc7b299b143bb7cc1658664cac49b8a78644d7251cf44d31dc3149c8a883b9",
+            "after": "08c45d298872c7eb57f22425fab435679f11c707dbfd9cadc0955bc639caf272",
+            "size": 56523
+        }
+    ]
+}
