@@ -1,0 +1,24 @@
+{
+    "schema": 1,
+    "from": "1.3.63",
+    "to": "1.3.64",
+    "php_min": "8.0.0",
+    "db_version": "20261209171856",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "templates/almi2026/cart.html",
+            "before": "2910cb7145c54c9a6e825f47987387008027ed5dedd2424f614c7e18efdcf7e1",
+            "after": "3533945322c2c67ba67cddd6d524a309415f3f8d9ed01ba4fb9195aead4cea9f",
+            "size": 10351
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/layout/base.html",
+            "before": "ba6eddce429cba44fdac106663c095c1398ee665c490faaa77bcf89287001485",
+            "after": "34b18d8f8c3be0150a3284e74a439f520175c55675dd498e2b9c48d3a71a01ba",
+            "size": 22829
+        }
+    ]
+}
