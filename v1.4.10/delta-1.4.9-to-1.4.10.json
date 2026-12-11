@@ -1,0 +1,101 @@
+{
+    "schema": 1,
+    "from": "1.4.9",
+    "to": "1.4.10",
+    "php_min": "8.0.0",
+    "db_version": "20261211171729",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/admin/controller/Orders.php",
+            "before": "f45cd52b8ed9a2d6154093fe53edcec7aaaa2b4c4f8ec796d84fb4be97661db4",
+            "after": "3faeed5d2c5c47791104904de9280cbb33463792197271a3f41e9b7fb770f784",
+            "size": 14769
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/orders/detail.html",
+            "before": "124a149bdfc06c587249ea7280e6c0793f35fffba8f3c25b35f734366cd80181",
+            "after": "a477bd3891b9d8668bbae35bdd7d188bf616c484d4131c4cca49388f2aaf670c",
+            "size": 9396
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/orders/index.html",
+            "before": "638a9227bb28a7d5061da59b601573c683580937c866166de563afae835ea351",
+            "after": "042d2d42dded0c7301ffb583811ab2b9f2046ffd5967fd077c70a4cb797e8a19",
+            "size": 9929
+        },
+        {
+            "op": "modify",
+            "path": "app/adminapi/controller/Order.php",
+            "before": "3322463dbdfd65a20c7842bcdd97aaab7ab95ffb4e56e8d3f9f83bcc1a403151",
+            "after": "fc7ced08a48e140119727cfdb6c3815deaf3efecc554e1b3f2db229957345dd7",
+            "size": 12041
+        },
+        {
+            "op": "modify",
+            "path": "app/api/controller/Order.php",
+            "before": "ecc859c9e72162185c1bc77657602af3d22d34285f0e0079f22b6fb45d4f9b51",
+            "after": "bc63ae678a5c28d7396a09478c6dd1eea612069b8c0144c91ec1844251318861",
+            "size": 20075
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/OrderService.php",
+            "before": "8b600201036f0b09d9996c44a6a8b5f3ce39dcce22f4f10b940275542cc6b685",
+            "after": "2769270b063e11b3c994bb737e3ca3f60e3dcbfad28ef16ebc41c970ac6a171d",
+            "size": 25216
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/PaymentService.php",
+            "before": "5dd0185cc4b92b11f3a9ca984c2a8c35b5396a781034a04683c08b4554271902",
+            "after": "321b3cd0d84de1cdc1c9a359c33dffa5cd9b6352dcc3acb221b78228ca9c4ac4",
+            "size": 17306
+        },
+        {
+            "op": "add",
+            "path": "database/migrations/000085_add_order_paid_at.php",
+            "before": null,
+            "after": "05116c5f36d9d427c4e5bfbe1d75cccf44b0e770e3d754308bf83faecfb69e29",
+            "size": 1298
+        },
+        {
+            "op": "modify",
+            "path": "docs/admin-api.md",
+            "before": "05b6f493843e2913fb7fb56116c8715a8bf139950a22ec4f82e704b2996d3013",
+            "after": "ce8e5e72775148c77d4ec7ec54c1f167d3980e0c7a08386d16f30a7528786e3e",
+            "size": 98452
+        },
+        {
+            "op": "modify",
+            "path": "docs/api.md",
+            "before": "34950fe5e603c4361fa3be8c2e25b9236a15131cd1375a28a4a19bd7fec65068",
+            "after": "89ae48f65d4462c77fda5f4e892d62277cce23d88fe7dd768d2786557c9c45ba",
+            "size": 59161
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/admin-api.md",
+            "before": "05b6f493843e2913fb7fb56116c8715a8bf139950a22ec4f82e704b2996d3013",
+            "after": "ce8e5e72775148c77d4ec7ec54c1f167d3980e0c7a08386d16f30a7528786e3e",
+            "size": 98452
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/openapi.yaml",
+            "before": "ffc3a4edc0245b31aad940961c39394f006008f79c9c33a46864532a8351a6e4",
+            "after": "6f71a3d401527c67e2a42bd5c659d82b794d030a84fc4309f924db6b1add727f",
+            "size": 154429
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/account-orders.html",
+            "before": "3ed73d7b99e23fb77bbf35e1b138bbe31c2d9ee064283607902b9287589a631d",
+            "after": "d9f4f7e653420e2b28f5f49f9cb58ca51cbf852ea82f4c6c53f69bf7b472421c",
+            "size": 7839
+        }
+    ]
+}
