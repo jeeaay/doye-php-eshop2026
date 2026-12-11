@@ -1,0 +1,73 @@
+{
+    "schema": 1,
+    "from": "1.4.14",
+    "to": "1.4.15",
+    "php_min": "8.0.0",
+    "db_version": "20261211171729",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/admin/view/products/form.html",
+            "before": "bf8f60ea857ca079d9e890af380bbce2af91a6b72930701215ab9ab68bb6a04f",
+            "after": "3da3feb9173664f8b91386cb12338a4305d9f85feb241cf0191ab086006bd5dd",
+            "size": 29830
+        },
+        {
+            "op": "modify",
+            "path": "app/common/command/ProductRoundTripTest.php",
+            "before": "1a85d36f04ecdb8038ef33ca886d174e65a864ea47ce3444568a068b63119353",
+            "after": "ed663bb92382059a29e19ba90e508d0bf2fd74e204d38afabd067b243bf3406f",
+            "size": 13357
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/AdminCrudService.php",
+            "before": "6738cbd7c85997a7eec2dba631f99fee34fc7a0e06555b44602c1d0238af5ed4",
+            "after": "814876c8ae8782e807b9ad928f6712878cf81f5b9e6a606c3210ede01f307d1b",
+            "size": 87479
+        },
+        {
+            "op": "modify",
+            "path": "docs/admin-api.md",
+            "before": "ae44efe81e0931eb5dfa53606f0030bd4ada3446486b4dd4d68edd7a58514432",
+            "after": "25930b6c79c31b002d0e813909ae51ef468bedf145b4f2cc75c62da6145d08ca",
+            "size": 99758
+        },
+        {
+            "op": "modify",
+            "path": "docs/agent-guide.md",
+            "before": "a1fab515f539c0481469dd18f8961038cab28a4e65cad7bfa9457705675bcf92",
+            "after": "35ebc190632a0f419ca14f3d64fd2f5c4c2469dab3fff9a3780159cf17dfe4d0",
+            "size": 14936
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/admin-api.md",
+            "before": "ae44efe81e0931eb5dfa53606f0030bd4ada3446486b4dd4d68edd7a58514432",
+            "after": "25930b6c79c31b002d0e813909ae51ef468bedf145b4f2cc75c62da6145d08ca",
+            "size": 99758
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/agent-guide.md",
+            "before": "a1fab515f539c0481469dd18f8961038cab28a4e65cad7bfa9457705675bcf92",
+            "after": "35ebc190632a0f419ca14f3d64fd2f5c4c2469dab3fff9a3780159cf17dfe4d0",
+            "size": 14936
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/openapi.yaml",
+            "before": "157375ec20d0d455b69027674299f10abd0b81c031deac2e583fb869bae17d56",
+            "after": "eeed2ad2062180c47d155b938fab60087647eac808226520e9e725b4b5c15ee2",
+            "size": 155330
+        },
+        {
+            "op": "modify",
+            "path": "public/static/js/product-editor.js",
+            "before": "e09e41dde585c22a2646dc402a5d819db06cf76549e411ac22d863175b53fcdc",
+            "after": "5dd47ad057b6e1b2e5fa815ed90650fd58be0d545aee2d8d444369d579be052d",
+            "size": 51477
+        }
+    ]
+}
