@@ -1,0 +1,24 @@
+{
+    "schema": 1,
+    "from": "1.4.12",
+    "to": "1.4.13",
+    "php_min": "8.0.0",
+    "db_version": "20261211171729",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/common/lib/payment/StripeGateway.php",
+            "before": "b6ebac477443ef1b8e9fdef4e357147764cdcb43a1f84fe3d3ff0386e36e0942",
+            "after": "5b1a9fe1fcb87b1cbbccdccae84c8e1855ee683621c9e002dc6fc36f6661031c",
+            "size": 19190
+        },
+        {
+            "op": "modify",
+            "path": "docs/api.md",
+            "before": "89ae48f65d4462c77fda5f4e892d62277cce23d88fe7dd768d2786557c9c45ba",
+            "after": "fa8c24497b8c48ada31e4b67cc6e42d3a109a839494f1c83d5d08a881e3a2f75",
+            "size": 59440
+        }
+    ]
+}
