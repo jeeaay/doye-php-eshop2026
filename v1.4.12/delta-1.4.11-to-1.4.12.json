@@ -1,0 +1,45 @@
+{
+    "schema": 1,
+    "from": "1.4.11",
+    "to": "1.4.12",
+    "php_min": "8.0.0",
+    "db_version": "20261211171729",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "public/almi2026/js/cart.js",
+            "before": "a3dea3511689b3410f4fa2332f3bf5124f1f858fc711d14dc8f52c962d1ae353",
+            "after": "c65e1866f3df08223cd8babc0bd9ec2c5dc848b27910b787c4b78e57981bd751",
+            "size": 32605
+        },
+        {
+            "op": "modify",
+            "path": "public/almi2026/js/site-pages.js",
+            "before": "2dd5dbee849bd414a55582682d5bf16f6b4b63e2f2d1f5821f4de06e78120885",
+            "after": "268ce908bbeeb407323f6180bfaeb1103fd38b0f141debd8ceda9ac9a7fae9ff",
+            "size": 60293
+        },
+        {
+            "op": "modify",
+            "path": "public/almi2026/js/store.js",
+            "before": "cb385caa4fd31ab344d84472796cadd8814f71845f23f9c9e872a0cf71c2551a",
+            "after": "611189170b63eee3024d9e937b5270f87f083e9dd165fc5f66839678b3015518",
+            "size": 14266
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/layout/base.html",
+            "before": "fe55f57ef5223e9b65f352d875a50a87be19d3e304a11c8a070a7de7a984e6f2",
+            "after": "9c19dee47ccfe091d2ace806d0bbfafede56cfd7bd89e177ac8d971c1d51763f",
+            "size": 24047
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/product.html",
+            "before": "73936d37275fdf62a8f6ae84f85706e7abd7e1c9453095357cf151eccacc16e1",
+            "after": "5f2912b1d8ce55cf80820c7e84ce901ea0b6cd38f95db72fc18bcf6299c26a0b",
+            "size": 38179
+        }
+    ]
+}
