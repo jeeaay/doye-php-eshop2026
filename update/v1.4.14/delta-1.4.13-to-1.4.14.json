@@ -1,0 +1,24 @@
+{
+    "schema": 1,
+    "from": "1.4.13",
+    "to": "1.4.14",
+    "php_min": "8.0.0",
+    "db_version": "20261211171729",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/admin/view/products/form.html",
+            "before": "1a13f96b6a4dd7e9d2c0fca4190bd35df6014a5992843fe3182b29711d7ae9f3",
+            "after": "bf8f60ea857ca079d9e890af380bbce2af91a6b72930701215ab9ab68bb6a04f",
+            "size": 29830
+        },
+        {
+            "op": "modify",
+            "path": "public/static/js/product-editor.js",
+            "before": "94c6af5b1ac0726d996e5037084072dee7d95eec880ac1e368afa0f297015a65",
+            "after": "e09e41dde585c22a2646dc402a5d819db06cf76549e411ac22d863175b53fcdc",
+            "size": 50920
+        }
+    ]
+}
