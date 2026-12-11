@@ -1,0 +1,150 @@
+{
+    "schema": 1,
+    "from": "1.4.1",
+    "to": "1.4.2",
+    "php_min": "8.0.0",
+    "db_version": "20261209171856",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/admin/controller/AdminBaseController.php",
+            "before": "4f54f6e817b176e5713d04e06b214e5d1dbf11ea659d68c9ef5a5e13ad9038da",
+            "after": "514e2c76f7e365000da4d2b077e8a40be4290bfeca8fa42e2290b188366f1f26",
+            "size": 3071
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/controller/Aftersales.php",
+            "before": "8828c9d0b1a72c11fda12cd074a65e03647c456f8502120379df9a5f61a823cd",
+            "after": "12346ebb71853d4aa616d124813d35a59050f8ee535bc9f548401c5bdc9fdb1c",
+            "size": 6367
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/controller/Orders.php",
+            "before": "f27d76d7d43c7a660e67bae20ea8b7101f76994f448368f3a25722ba63f3aa48",
+            "after": "f45cd52b8ed9a2d6154093fe53edcec7aaaa2b4c4f8ec796d84fb4be97661db4",
+            "size": 14525
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/aftersales/index.html",
+            "before": "6ecf2630ddf0f2793070b4a700c50073e6ec26ae83c872609f09fe94ef49ef7a",
+            "after": "3c738ce6e93000c7c544c09eed9ab73601cde91ed8054696db518b32854d22e4",
+            "size": 8582
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/auth/login.html",
+            "before": "6de6cfc1055e5e9b9b4efd79aacc968a27ec6bb3aae2825379d125d4bdb8841f",
+            "after": "f2a1be9b77036b711efa5eb8c52b5291036c76cc424a11160019a0d21f5e0168",
+            "size": 1849
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/layout/base.html",
+            "before": "dd4a32e34a050e3a2d735d0e6fce2e79c482acc25d590166a4a7c92f17a08443",
+            "after": "5480f4bd8ffac3342392d709784a0e090c00fa43c6dc174c4f59e1a7a71282ef",
+            "size": 6904
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/orders/detail.html",
+            "before": "afc6247911644376b71b31062a3212210a429b27d8951c10e1424b796d8d575d",
+            "after": "129d0c6d0e66d6cc921471426fd876b2c076137ea6b899c71c6f1f8b0a45cb39",
+            "size": 8880
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/orders/index.html",
+            "before": "b4e20806c907f78afc3004ef3f527af329077bb8649659cd20e44e88410a1259",
+            "after": "638a9227bb28a7d5061da59b601573c683580937c866166de563afae835ea351",
+            "size": 9828
+        },
+        {
+            "op": "modify",
+            "path": "app/adminapi/controller/Order.php",
+            "before": "1f5e1e134a6ebf6253c856507f5c26706a1099eb5e6cc1d4958861e8352eca27",
+            "after": "3322463dbdfd65a20c7842bcdd97aaab7ab95ffb4e56e8d3f9f83bcc1a403151",
+            "size": 11679
+        },
+        {
+            "op": "add",
+            "path": "app/common/exception/PendingAftersaleException.php",
+            "before": null,
+            "after": "c2ce09e016052c81031e53fbf028806ac4d3d5f1ce8b446872c576b93e643f75",
+            "size": 1005
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/AdminCrudService.php",
+            "before": "7c8be98a32c171ed5f16f5cb27c31155fc0c185bca234f73152c84a2be5b456d",
+            "after": "03cbccdf52b95eff54a1853b2258b8bc787b9861c99c0d784e91a7794813c59f",
+            "size": 85792
+        },
+        {
+            "op": "add",
+            "path": "app/common/service/OrderRefundSummaryService.php",
+            "before": null,
+            "after": "50e6cf3f0981d7e0201236716b12f788ece26bcf37ed6b7beb3ffc42f6f847ce",
+            "size": 14879
+        },
+        {
+            "op": "modify",
+            "path": "app/common/support/AdminMenu.php",
+            "before": "b8de3b3576bf1e45ea0f726a89198d808903406efa1bc64930c5ff0e2b313b57",
+            "after": "4e53aae95e4c8bf698fb4b9464493b2ec485ecbfccf9c7a141ea9a1f71474f48",
+            "size": 8586
+        },
+        {
+            "op": "modify",
+            "path": "docs/admin-api.md",
+            "before": "cddc381400f76c21f3efcd059bfe25fa640f8b947a53a0de33998abef957722e",
+            "after": "4accf3ae9303902ed7b9a5d3b35917175a827f40d15c1cd372948ba1f08ca666",
+            "size": 97294
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/admin-api.md",
+            "before": "cddc381400f76c21f3efcd059bfe25fa640f8b947a53a0de33998abef957722e",
+            "after": "4accf3ae9303902ed7b9a5d3b35917175a827f40d15c1cd372948ba1f08ca666",
+            "size": 97294
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/openapi.yaml",
+            "before": "599c7bb3e18af7268a0bc29f8eaba874a9cb2a4cb26262219e91f9fa4c5886cf",
+            "after": "760dc89a202db3a730b77619b24cc973290940d627c03650b4b93cac06e8a054",
+            "size": 152992
+        },
+        {
+            "op": "modify",
+            "path": "public/static/css/pages/orders-detail.css",
+            "before": "82440a272e4b9ed368668a54498c97f8de58ad690cb3f9b411b3c370c7d18a00",
+            "after": "8e3968de5f21647638ec2936ddfe407af4996600bb7c773d4b884528f5752de8",
+            "size": 3406
+        },
+        {
+            "op": "modify",
+            "path": "public/static/css/pages/orders-index.css",
+            "before": "70030f994e1c3dd8fc2bd55d2bc66704b15f5ee020366dec60d1346f262073ed",
+            "after": "eb093ae4f85f952f255493e48fcd507690cd9824d5501c6b212ee1dbcb8fc8c4",
+            "size": 2548
+        },
+        {
+            "op": "modify",
+            "path": "public/static/css/style.css",
+            "before": "c0a1d1bf06c4a351dfa50cf1ae705f1c1386edeb22ca1531c2f9e1a53e735faf",
+            "after": "420b5068c144274d7b81e53a6f4a59139c903fee2d7cecab71032170b792b006",
+            "size": 18333
+        },
+        {
+            "op": "modify",
+            "path": "public/static/js/admin-crud.js",
+            "before": "07f2dcd5be3f055e12dadb64a8dd4b1da2ca5f905d00da5081cf469b85d11fb7",
+            "after": "d34fc70b573e286b3d4131143315475e30220dc4c1ede8fe660ab8c81eb4bda3",
+            "size": 4519
+        }
+    ]
+}
