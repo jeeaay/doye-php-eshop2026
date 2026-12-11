@@ -1,0 +1,192 @@
+{
+    "schema": 1,
+    "from": "1.4.7",
+    "to": "1.4.8",
+    "php_min": "8.0.0",
+    "db_version": "20261211151118",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/admin/controller/Aftersales.php",
+            "before": "12346ebb71853d4aa616d124813d35a59050f8ee535bc9f548401c5bdc9fdb1c",
+            "after": "fd4e20f91a6008caee8ed1a9e4a7f9a44da4076ff2680e44349e29bcce7caaef",
+            "size": 6767
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/aftersales/index.html",
+            "before": "3c738ce6e93000c7c544c09eed9ab73601cde91ed8054696db518b32854d22e4",
+            "after": "e7d32f16a9c07f3b2bfcf79458a1ad7c91eddbf983a16624107de6112cd43688",
+            "size": 8885
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/orders/detail.html",
+            "before": "129d0c6d0e66d6cc921471426fd876b2c076137ea6b899c71c6f1f8b0a45cb39",
+            "after": "124a149bdfc06c587249ea7280e6c0793f35fffba8f3c25b35f734366cd80181",
+            "size": 9198
+        },
+        {
+            "op": "modify",
+            "path": "app/api/controller/Aftersale.php",
+            "before": "db96001cdb9e05ea40fff9dcdc4319d260b9fac6bb3cb8a8c8da210fca90ba07",
+            "after": "0b2b2dfcc891371956b33e02cfb17a68e1de365398fc854d867a298b4e4582f7",
+            "size": 11601
+        },
+        {
+            "op": "modify",
+            "path": "app/api/controller/Order.php",
+            "before": "15cf825f200e46bcaa0703d38b2c4770cdbd0da85e749a968e84a182bad0b97b",
+            "after": "ecc859c9e72162185c1bc77657602af3d22d34285f0e0079f22b6fb45d4f9b51",
+            "size": 19647
+        },
+        {
+            "op": "add",
+            "path": "app/common/command/PointsRefundSelftest.php",
+            "before": null,
+            "after": "c66f9e3adaf75b6e9380e5fd519fc4c6488a6654d972c268b56b5ebde5f6297d",
+            "size": 12523
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/OrderRefundSummaryService.php",
+            "before": "50e6cf3f0981d7e0201236716b12f788ece26bcf37ed6b7beb3ffc42f6f847ce",
+            "after": "0b1eed98ef793ddcd16823baf90f0e20a42a4fc8956168e84d3ccaf374a60fdb",
+            "size": 15777
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/PointsService.php",
+            "before": "461fbeba37dd98bfb8a028100b38e87b5b79e6e64bb251ef1adde1ddefbff88b",
+            "after": "75870d9ac9cf25a7070d1b1bc798a552053fb3d8a3d1817a93d98771aa7282c8",
+            "size": 37778
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/RefundService.php",
+            "before": "95d931502e451057b8623c652036a2c6a6f2d19bba92fc9591837d18bd70d520",
+            "after": "aeaea47dc6dd0d09ec9790cdbe84cb7b0040a409537cebc7f3ca5a710268802a",
+            "size": 29956
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/ar/site.php",
+            "before": "425b4e24815ff5ee7190594a8b43c354c17c6ad7c8170bb13073375ceb33cf90",
+            "after": "a3cc4d2771e2e4947301916ef6d80f90ca0be6f6073e35bb0f346f8e6d959d73",
+            "size": 26074
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/de/site.php",
+            "before": "eade06c2980b7bdfa559fe0b4df0aef985d9c77dcaab3320d02a109b5060b2f3",
+            "after": "56fa4747d49dfc333a105f095cedccfb9790a3f99bb089368c60f631e33bde91",
+            "size": 22686
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/en/site.php",
+            "before": "15c9fba1196b77493732b85ef9474a4c7d20a89442359b81427a0f6f2eeca139",
+            "after": "65ef0331bbdf429b85bfe616bd3b5c9dccf9212007096b0a7a52f887937bf335",
+            "size": 21596
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/es/site.php",
+            "before": "d6462b249b9e9d0eb707972e8f26916c53297fdf19f00606627c3c28f838b4de",
+            "after": "f21d169fa22d46616d0c334272c5d7d6d863894542ac8ba8f63aa42d80d606e4",
+            "size": 22374
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/fr/site.php",
+            "before": "126b1fc1a4771742f03053fc5d4371bebd274a6b395a1bd10cbb32d3fa6591e5",
+            "after": "950e47a6a13c2e2865fc5b5cd3d67c7d5a2f35df226f7f4115215464e8db5ab8",
+            "size": 22871
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/it/site.php",
+            "before": "082d1fea0956983dcc8fcc8eaeb48a62e0c1ef63f55ac035fbcb5196997d8e2d",
+            "after": "075e68a1491962e27c9eae05c856f7c7992ff09740231f089e255cfd73c8158b",
+            "size": 22316
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/ja/site.php",
+            "before": "2c7a10b29589083412862799e60f09827d870df9bcc0f2f46ba5837aaf9c35b1",
+            "after": "6a3a2b4a7ff52f1ba37bd267ca82f9cad74107e375c3fade67209bc8db2d8555",
+            "size": 23866
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/ko/site.php",
+            "before": "a833396ba0861592a31caf02313cb1c7d9960e3e7324ef3c0a3d175f1017949d",
+            "after": "277969cd4f5897ca062aadf167ebb9eaa40adb61491a586af84c1734621c5cde",
+            "size": 23392
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/pt/site.php",
+            "before": "7fdf38f3cdf95beb9fb3cf692fe178a7c994ed229cf6e032f8d49b19ae6d3582",
+            "after": "dd76b185f903e2584d754980d0f17da83b4ecee68d591c93d5bc40d483d2bc9e",
+            "size": 22393
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/ru/site.php",
+            "before": "c2b18af4f93152c58c58ff3ebb521f08e4fa76421024fc0662f98021c5ccd2ce",
+            "after": "be0c1fc632e3008f1c0ed9a50aa0b12e8e2b09109d7a7b43f5c5e96ac05a190f",
+            "size": 28281
+        },
+        {
+            "op": "modify",
+            "path": "app/lang/zh/site.php",
+            "before": "6a192ad3ff8de39eb104488660c54fd25994b1a3e377f03ab689fc388d790a58",
+            "after": "7c76757bcaafb8fb7dffce16da20d286124677b5709ea89ed2f916121e3f4a69",
+            "size": 20742
+        },
+        {
+            "op": "modify",
+            "path": "config/console.php",
+            "before": "264c51b18d48459c08f8f83e08ac0a467e2e5d7c2eca506b0dcf6f387c9fa523",
+            "after": "4eefda2347ae54878e659630f48b33c82e739ef103d2c4604fb7862bc1cc6af1",
+            "size": 3286
+        },
+        {
+            "op": "add",
+            "path": "database/migrations/000084_add_refund_points_settlement.php",
+            "before": null,
+            "after": "93bac4def1f6ad342715af079909d272ea9b26066b78f4fb86a582c67cc4a33b",
+            "size": 3318
+        },
+        {
+            "op": "modify",
+            "path": "docs/admin-api.md",
+            "before": "4accf3ae9303902ed7b9a5d3b35917175a827f40d15c1cd372948ba1f08ca666",
+            "after": "59bab6d76682f840e87133b0922b6c615a71cd43ac12df27e4814180fa8a74b1",
+            "size": 97413
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/admin-api.md",
+            "before": "4accf3ae9303902ed7b9a5d3b35917175a827f40d15c1cd372948ba1f08ca666",
+            "after": "59bab6d76682f840e87133b0922b6c615a71cd43ac12df27e4814180fa8a74b1",
+            "size": 97413
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/openapi.yaml",
+            "before": "760dc89a202db3a730b77619b24cc973290940d627c03650b4b93cac06e8a054",
+            "after": "2f277788c65c54c194e5f0711b97fbfac09ac96448ab033ea6d132b9efd9b38c",
+            "size": 153404
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/account_order_detail.html",
+            "before": "d49a034a99d30602a2ad1f0584d635d6f304f304c4e4d9bf7a0b1cd011b9370f",
+            "after": "f7cb541796dc5d31c2d1d1c0e44100fec985d1a2a02b908c5a46db6e641c1baf",
+            "size": 25955
+        }
+    ]
+}
