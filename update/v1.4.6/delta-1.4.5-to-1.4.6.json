@@ -1,0 +1,80 @@
+{
+    "schema": 1,
+    "from": "1.4.5",
+    "to": "1.4.6",
+    "php_min": "8.0.0",
+    "db_version": "20261209171856",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "templates/almi2026/account-addresses.html",
+            "before": "cfb50b6dfdb6741ff90eedaac8d662abb341e0bc0fa7b3adf4251dee331cce0e",
+            "after": "2582952f55050c3346b4c8a11155292ec388dd4465b6299c3921960e5c4f1566",
+            "size": 7245
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/account-coupons.html",
+            "before": "a3dc7ba20a9c41d2847c1d0ae99c234e5da0c6e0b8ed463ec4add7ad642e28f2",
+            "after": "3c9646242d133fe93e0ae698f20ec365f69108393915c24f26eb798e7a6043d2",
+            "size": 5234
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/account-logout.html",
+            "before": "5a3353a3feef9ed24cb7505ab8f71a808f1d1854c3f587e25956b71fd9615ff0",
+            "after": "6b9f946ed0c174ca8e43767702cffe39cca638b7f8098bab3c49f65568e079eb",
+            "size": 2425
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/account-orders.html",
+            "before": "5cddf7530ead235c9a291d7f3724bf0de3e440777985efc485c28aa3eff2beee",
+            "after": "3ed73d7b99e23fb77bbf35e1b138bbe31c2d9ee064283607902b9287589a631d",
+            "size": 7822
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/account-overview.html",
+            "before": "fde3603fc3c269ab5b556752347de7a8b611b2671384c1a741273ee23ad1b09a",
+            "after": "9a705d568472763cd33c05564dfc5fe8a47b52f28c9dd073e4255711f79a85e7",
+            "size": 5728
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/account-reviews.html",
+            "before": "cc0fb4036b4c548081ab7e2a148fae80113aeb412162b12cebd720b3ea080e0b",
+            "after": "930267ee7a26d78c78688c48e9b7b311ab6cf798d195df58dc886986778b1651",
+            "size": 6009
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/account-rewards.html",
+            "before": "60a16086e72169bdc08e10d2c1e69191fa4ac253aba06b0b5edc6e1d6cc0f5a5",
+            "after": "e84db3b9bed2e5c1bfd4baa5299356b59e1033b7dffe2281b974e6bc379294cc",
+            "size": 6029
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/account-wishlist.html",
+            "before": "74528ca5e05b63cd40fb4990fc1910db4dcf5d5766b846214636e84c3cdd92d8",
+            "after": "09c8fd5d8c1302d476c80606ea69d46bcda7c6ff769bbd09ffd1afcdd7f5358e",
+            "size": 3358
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/account_order_detail.html",
+            "before": "79c98eaecde91383390c134ad3282b679358e0891389056d178f6fcc69f8bb15",
+            "after": "b6eafb417d5afd5af5531ff820a0f1748bef46772318fda136b3f382100865ba",
+            "size": 25064
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/layout/base.html",
+            "before": "261761f1b09d434034f7a81d3924569738e9f9ef29155a860941d58d7d4bd7a7",
+            "after": "d725308e61971269ab4c44353f8f15037b90d341c6b7970410714d588504b711",
+            "size": 22838
+        }
+    ]
+}
