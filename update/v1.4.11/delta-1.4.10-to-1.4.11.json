@@ -1,0 +1,87 @@
+{
+    "schema": 1,
+    "from": "1.4.10",
+    "to": "1.4.11",
+    "php_min": "8.0.0",
+    "db_version": "20261211171729",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/admin/controller/Aftersales.php",
+            "before": "c05654ace97cb6fd54bcdef4bfdfda216647f18461604fa09f3672c0e10aec8d",
+            "after": "b956b564bed26463e7e0a19b990e0a9622d4480bff24e739d1d12b6c677c9436",
+            "size": 10241
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/route/admin.php",
+            "before": "bae0ac36e00b7dc2df73447cd301936919c68f075fc45a3de4416953f9ae9e62",
+            "after": "683fbb8586404910feea8ec816f25987646fe65399c185e1f8d7ba94fbb66533",
+            "size": 16709
+        },
+        {
+            "op": "add",
+            "path": "app/admin/view/aftersales/detail.html",
+            "before": null,
+            "after": "c4e37555948eb6c081c442d3b18ad9ef09814b6d06cbcc6dd2084cd132235946",
+            "size": 10117
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/aftersales/index.html",
+            "before": "3a5bb7fc128beb44a4ddda718e10aa515fa56245c5052d5de6b533048e139163",
+            "after": "df14a92890e91023f80e39a8230ff6db081db4729878b10f9207f330d1e4d10e",
+            "size": 9909
+        },
+        {
+            "op": "modify",
+            "path": "app/adminapi/controller/Aftersale.php",
+            "before": "ba78b2ee2bf336fc791c8c67964ea873a07a2c59eb83e15056b7b49a56e368d0",
+            "after": "415c9bb14fdb3deefb9f76784f2ee7022ad3d76cb2144ca9010185da47946b1f",
+            "size": 1694
+        },
+        {
+            "op": "modify",
+            "path": "app/adminapi/route/adminapi.php",
+            "before": "9f136c6ed3062fce9e1a3e3d5fd73bad91a0bc08b7f9b273af9eba687a7a0f37",
+            "after": "722365bba9799b07fd857a5b5e80850d40e1756d9a29503b98519dd97b1e2241",
+            "size": 17443
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/AdminCrudService.php",
+            "before": "fc23c93b642a69bee046427d58ce43f49e8d205a73b819b6cbaf16cad3542cd6",
+            "after": "6738cbd7c85997a7eec2dba631f99fee34fc7a0e06555b44602c1d0238af5ed4",
+            "size": 86659
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/AftersaleService.php",
+            "before": "e53f18c528f6cda44b3b86ff325ef54aba710bf8cd75d2f23e4fccf36c1b66c3",
+            "after": "c0b5de1cbf5c45d67ffd13eff1ccaf6b691976a9cb798c00c5542370b5f04583",
+            "size": 20430
+        },
+        {
+            "op": "modify",
+            "path": "docs/admin-api.md",
+            "before": "ce8e5e72775148c77d4ec7ec54c1f167d3980e0c7a08386d16f30a7528786e3e",
+            "after": "ae44efe81e0931eb5dfa53606f0030bd4ada3446486b4dd4d68edd7a58514432",
+            "size": 99541
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/admin-api.md",
+            "before": "ce8e5e72775148c77d4ec7ec54c1f167d3980e0c7a08386d16f30a7528786e3e",
+            "after": "ae44efe81e0931eb5dfa53606f0030bd4ada3446486b4dd4d68edd7a58514432",
+            "size": 99541
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/openapi.yaml",
+            "before": "6f71a3d401527c67e2a42bd5c659d82b794d030a84fc4309f924db6b1add727f",
+            "after": "157375ec20d0d455b69027674299f10abd0b81c031deac2e583fb869bae17d56",
+            "size": 155091
+        }
+    ]
+}
