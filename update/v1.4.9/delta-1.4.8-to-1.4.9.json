@@ -1,0 +1,115 @@
+{
+    "schema": 1,
+    "from": "1.4.8",
+    "to": "1.4.9",
+    "php_min": "8.0.0",
+    "db_version": "20261211151118",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "app/admin/controller/Aftersales.php",
+            "before": "fd4e20f91a6008caee8ed1a9e4a7f9a44da4076ff2680e44349e29bcce7caaef",
+            "after": "c05654ace97cb6fd54bcdef4bfdfda216647f18461604fa09f3672c0e10aec8d",
+            "size": 7401
+        },
+        {
+            "op": "modify",
+            "path": "app/admin/view/aftersales/index.html",
+            "before": "e7d32f16a9c07f3b2bfcf79458a1ad7c91eddbf983a16624107de6112cd43688",
+            "after": "3a5bb7fc128beb44a4ddda718e10aa515fa56245c5052d5de6b533048e139163",
+            "size": 10032
+        },
+        {
+            "op": "modify",
+            "path": "app/adminapi/controller/Aftersale.php",
+            "before": "4144b178cc4c53d4e14567c754b01ecd6f24772809793a2574c77e1a1c4c0e00",
+            "after": "ba78b2ee2bf336fc791c8c67964ea873a07a2c59eb83e15056b7b49a56e368d0",
+            "size": 1223
+        },
+        {
+            "op": "modify",
+            "path": "app/adminapi/route/adminapi.php",
+            "before": "0897a35e2906ec08677323cd20743d7c8852035d276433d71f86b30867805655",
+            "after": "9f136c6ed3062fce9e1a3e3d5fd73bad91a0bc08b7f9b273af9eba687a7a0f37",
+            "size": 17337
+        },
+        {
+            "op": "modify",
+            "path": "app/common/lib/payment/PaypalGateway.php",
+            "before": "384732db0175d82e2258f1c8115b2c0670c2fd47f4dcacee50ec9af419788519",
+            "after": "1389ccc56d8558b6508b632526a80eccabcb8d75fcde6a3e710c803a963791df",
+            "size": 12963
+        },
+        {
+            "op": "add",
+            "path": "app/common/lib/payment/RefundQueryGatewayInterface.php",
+            "before": null,
+            "after": "347ba0280c00429e0a01743eb36bf8b75ae1618bfcde96b01f9f626ea76e60aa",
+            "size": 990
+        },
+        {
+            "op": "modify",
+            "path": "app/common/lib/payment/StripeGateway.php",
+            "before": "78ed09c9d271a5bc54e89662d80c6c30379a0866eecbe6177e07530f2a846899",
+            "after": "b6ebac477443ef1b8e9fdef4e357147764cdcb43a1f84fe3d3ff0386e36e0942",
+            "size": 15954
+        },
+        {
+            "op": "modify",
+            "path": "app/common/lib/payment/WechatPayGateway.php",
+            "before": "41f0b2d93ce1b6a991f598dc740eca742cdefe0e6c8dd53dda2d98a96954235d",
+            "after": "193283000a2cb38c4fd7f85a5f676461f4ea053d4050f9ab2d18db619ef603a5",
+            "size": 11316
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/AdminCrudService.php",
+            "before": "03cbccdf52b95eff54a1853b2258b8bc787b9861c99c0d784e91a7794813c59f",
+            "after": "fc23c93b642a69bee046427d58ce43f49e8d205a73b819b6cbaf16cad3542cd6",
+            "size": 86329
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/AftersaleService.php",
+            "before": "bd970a09eb30c839ae1e7c3d08e749522e6a4cfc4376cd39ac65909756c86a2a",
+            "after": "e53f18c528f6cda44b3b86ff325ef54aba710bf8cd75d2f23e4fccf36c1b66c3",
+            "size": 13577
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/PaymentService.php",
+            "before": "aa91cb812bb2419f5a9f6c5eaf7b7d2e958b2789253d69f1ac81723afdced384",
+            "after": "5dd0185cc4b92b11f3a9ca984c2a8c35b5396a781034a04683c08b4554271902",
+            "size": 17144
+        },
+        {
+            "op": "modify",
+            "path": "app/common/service/RefundService.php",
+            "before": "aeaea47dc6dd0d09ec9790cdbe84cb7b0040a409537cebc7f3ca5a710268802a",
+            "after": "7331b5a4539c9178fb909bdebf755086a9095bf39a9747355519dc6d2f2605cc",
+            "size": 33183
+        },
+        {
+            "op": "modify",
+            "path": "docs/admin-api.md",
+            "before": "59bab6d76682f840e87133b0922b6c615a71cd43ac12df27e4814180fa8a74b1",
+            "after": "05b6f493843e2913fb7fb56116c8715a8bf139950a22ec4f82e704b2996d3013",
+            "size": 98264
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/admin-api.md",
+            "before": "59bab6d76682f840e87133b0922b6c615a71cd43ac12df27e4814180fa8a74b1",
+            "after": "05b6f493843e2913fb7fb56116c8715a8bf139950a22ec4f82e704b2996d3013",
+            "size": 98264
+        },
+        {
+            "op": "modify",
+            "path": "public/admin-api/openapi.yaml",
+            "before": "2f277788c65c54c194e5f0711b97fbfac09ac96448ab033ea6d132b9efd9b38c",
+            "after": "ffc3a4edc0245b31aad940961c39394f006008f79c9c33a46864532a8351a6e4",
+            "size": 154239
+        }
+    ]
+}
