@@ -1,0 +1,17 @@
+{
+    "schema": 1,
+    "from": "1.4.18",
+    "to": "1.4.19",
+    "php_min": "8.0.0",
+    "db_version": "20261211171729",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "templates/almi2026/about.html",
+            "before": "a65095a9fa606854ae1d7ac7f0b5245e22505d1764f2d76c292a8b5a9a6a9a50",
+            "after": "b1157c2c7964ee6446043b0ec5586bbe9d1dae80f3394da163b547f150210759",
+            "size": 4249
+        }
+    ]
+}
