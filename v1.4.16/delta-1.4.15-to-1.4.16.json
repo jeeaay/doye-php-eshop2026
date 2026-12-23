@@ -1,0 +1,87 @@
+{
+    "schema": 1,
+    "from": "1.4.15",
+    "to": "1.4.16",
+    "php_min": "8.0.0",
+    "db_version": "20261211171729",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "public/almi2026/css/pages/service.css",
+            "before": "978fc4d28de33264559e6ceedb21d19d38ad945f82bd639644f461020aa7df81",
+            "after": "8319f595ea959971c0af2a83ac9ac3ea4cef3e78da30a360558e97dcfd7ec576",
+            "size": 10500
+        },
+        {
+            "op": "add",
+            "path": "public/almi2026/img/service/banner.jpg",
+            "before": null,
+            "after": "f77ee6085a5e7b69cb9679e5d5cf8bbde6c3654580e952d3e26905aadf75aa8f",
+            "size": 39530
+        },
+        {
+            "op": "add",
+            "path": "public/almi2026/img/service/returns.jpg",
+            "before": null,
+            "after": "edf1ac0e03502c7798d0360a33074b0bb9c6fc78c635ea679db1fc1de6482228",
+            "size": 34869
+        },
+        {
+            "op": "add",
+            "path": "public/almi2026/img/service/service-factory.jpg",
+            "before": null,
+            "after": "3aa110ebbfad73c5419cebbaafc950e3941dec7fe3eacbca14f31d224e767413",
+            "size": 25510
+        },
+        {
+            "op": "add",
+            "path": "public/almi2026/img/service/shipping1.jpg",
+            "before": null,
+            "after": "1ce88a39b044f899989c6a1abfd92b5a4564672c0d2bac4356de52672e0bb89d",
+            "size": 5855
+        },
+        {
+            "op": "add",
+            "path": "public/almi2026/img/service/shipping2.jpg",
+            "before": null,
+            "after": "2607d82c3489fdc969af375850ce1ea66a47ef37e08d2c12e9b6a2eb18a6e0ce",
+            "size": 6467
+        },
+        {
+            "op": "add",
+            "path": "public/almi2026/img/service/shipping3.jpg",
+            "before": null,
+            "after": "b7dd5a09875cf7fde410bac50a0cd51c7b268d631498c83d02dc06293a3dd295",
+            "size": 5821
+        },
+        {
+            "op": "add",
+            "path": "public/almi2026/img/service/shipping4.jpg",
+            "before": null,
+            "after": "e45f117bf2350c9bb0126a8e764b73d1ea169eeff0a480ec461c12507e77ae3b",
+            "size": 5279
+        },
+        {
+            "op": "add",
+            "path": "public/almi2026/img/service/support-team-bg.jpg",
+            "before": null,
+            "after": "bc872e538c94d2c6af8c27f10492692f99ea35e92ed3f0b58302d2daa131f390",
+            "size": 55147
+        },
+        {
+            "op": "add",
+            "path": "public/almi2026/img/service/warranty-bg.jpg",
+            "before": null,
+            "after": "a613f6a0882c4ffa964084c6585169ddadaf32627945aaeab9dbca8d4cac294c",
+            "size": 78525
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/service.html",
+            "before": "2e44b9f60ce2e6b8439e1aa7a3d5514422e3f41328b7d46b2bdc01274250f14d",
+            "after": "73ae062e1829904103a037f59d6b940b67fb4b2af92bbb06aecfcc01df734095",
+            "size": 8774
+        }
+    ]
+}
