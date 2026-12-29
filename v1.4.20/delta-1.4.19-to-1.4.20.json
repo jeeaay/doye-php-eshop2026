@@ -1,0 +1,38 @@
+{
+    "schema": 1,
+    "from": "1.4.19",
+    "to": "1.4.20",
+    "php_min": "8.0.0",
+    "db_version": "20261211171729",
+    "need_vendor": false,
+    "ops": [
+        {
+            "op": "modify",
+            "path": "public/almi2026/css/pages/service.css",
+            "before": "c4608bb993885578253d2ba5ca6a3cb53462ca589a7c332a66200264b5e63d7c",
+            "after": "e4d1b84fe85893d26aefb61444a565404ba0aca4af995858de8ce77f46cd5cdd",
+            "size": 12514
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/about.html",
+            "before": "b1157c2c7964ee6446043b0ec5586bbe9d1dae80f3394da163b547f150210759",
+            "after": "b43e56baaf07fc4676e56846dcd660cd2a9a2b4e7162cfa0b6278c926324ae43",
+            "size": 4330
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/layout/base.html",
+            "before": "2365665d4f463c5c35b4752f0530c1db2ceedc4e113de1bc185919cd8d53858a",
+            "after": "8fe7d67ed8d1d0618da5bab434f2f5ed1a281ba288bda397997ee7ab8699c7dd",
+            "size": 24031
+        },
+        {
+            "op": "modify",
+            "path": "templates/almi2026/service.html",
+            "before": "d1134e6aefab245369de333c1227b9177d7ad4ca93f40415f2ddd70e30224d11",
+            "after": "ce35ab082ca4c22e21303d3e2f483ffc0cc9e44231c77089592698d76f408cd2",
+            "size": 10235
+        }
+    ]
+}
